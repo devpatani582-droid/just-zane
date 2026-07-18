@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dello :) 💚</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#0f5132,#198754,#43aa5c,#90ee90);
+background-size:400% 400%;
+animation:bg 10s infinite alternate;
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+
+}
+
+@keyframes bg{
+
+0%{background-position:left;}
+100%{background-position:right;}
+
+}
+
+.container{
+
+width:90%;
+max-width:700px;
+
+}
+
+.page{
+
+display:none;
+
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(15px);
+border-radius:25px;
+padding:35px;
+text-align:center;
+color:white;
+animation:fade .6s;
+
+box-shadow:0 0 30px rgba(0,0,0,.2);
+
+}
+
+.page.active{
+
+display:block;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+h1{
+
+font-size:40px;
+margin-bottom:20px;
+
+}
+
+p{
+
+font-size:18px;
+line-height:1.8;
+margin-bottom:25px;
+
+}
+
+button{
+
+background:white;
+color:#198754;
+
+border:none;
+padding:14px 28px;
+font-size:17px;
+font-weight:bold;
+border-radius:50px;
+cursor:pointer;
+margin:10px;
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+background:#d1ffd9;
+
+}
+
+.heart{
+
+font-size:75px;
+animation:heart 1.3s infinite;
+
+}
+
+@keyframes heart{
+
+50%{
+
+transform:scale(1.2);
+
+}
+
+}
+
+.forgive{
+
+font-size:55px;
+margin:25px 0;
+animation:glow 1s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:0 0 10px white;
+
+}
+
+to{
+
+text-shadow:0 0 25px #8fff8f;
+
+}
+
+}
+
+@media(max-width:600px){
+
+h1{
+
+font-size:30px;
+
+}
+
+p{
+
+font-size:16px;
+
+}
+
+button{
+
+width:100%;
+margin-top:10px;
+
+}
+
+.forgive{
+
+font-size:42px;
+
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="page active">
+
+<div class="heart">💚</div>
+
+<h1>Dello :)</h1>
+
+<p>
+Good morning ji d: yrrr mujhe na bahut regret hora tha 
+so isliye mene ye wapis bana ke send kr raha hope aap meri baate samaj paye :)
+</p>
+
+<button onclick="next()">Idhar click kre madam ➜</button>
+
+</div>
+
+<div class="page">
+
+<h1>Please yrr dhyan se sunna :)</h1>
+
+<p>
+yrrr mena hamesha se akela raha  dekho mujhe kis ne nahi samja 
+na mujhe kabhi mere ghar wale samaj paye ki meri problem kya hai me kya krna chahta
+na mere koi dost hai and ek cousin sis hai usse bhi meri thodi banti bs
+so yk trauma ek esi chiz hai jo person ki life puri bigad sakta bs jitna
+ho sake me utna past ko bhulane ki try kr raha .
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">Idhar :) ➜</button>
+
+</div>
+
+<div class="page">
+
+<h1>Aap tino mere liye everything ho 💚</h1>
+
+<p>
+Yrrr aap tin meri life me aaye mujhe tab pata chala ki nahi sab ek jese nahi hote
+bss me tabhi se aapse attach hogya aapko jo chahiye mene aap tino ko dene ki koshis ki taki aap kahi chale na jao 
+yk me sab share kr sakta hu bs aap tino ko nahi kr sakta  share,
+yrrr me na aap tino ko khush rakhne ka try kiye hamesha best diya but pata nahi mere se kesi galti hojati idk me bs
+chahta hu ki koi aapko chin na le and koi aaye ga aapke pass uski to pura manipulate hi krdena life hi kha jauga uski
+duniya me or bhi to log hai yrr meri 3 baheno ke piche kyu pade hai sab pata nahi kab tak reh pauga but me apna best duga :)
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">idhar ungli maro :) ➜</button>
+
+</div>
+
+<div class="page">
+
+<h1>hehe:) 💚</h1>
+
+<p>
+yk kuch baate hoti esi jisko batane se hasitation hoti or uncomfirtable hota aapko pata hai na mene sab bata rakha aapko me kesa person hu
+mene ye sab isliye kiya tha ki me permanent reh saku aap tino ke sath and ik sabke intension kese hote aapke sath friendship kyu krte ik 
+me just protect kr raha cuz sab ek jese nahi hoge sab meri trh nahi samajege yrr ik aap tino kese ho or ab to 1 year se bhi jyada hogya hai
+so ik everything abt u 3 so isliye me aapko sabse dur rakhta tha ki koi aa na jaye 
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">idhar ungli maro :) ➜</button>
+
+</div>
+
+<div class="page">
+
+<h1>:p 💚</h1>
+
+<p>
+yrr aaj tak itna possesive nahi hua bs aap tino ke liye hu and ig jitna khayal aapke papa aap tino ka rakhte me bhi utna hi khayal rakhta 
+kabhi hi galat aapke  bare me nahi socha and na hi sochuga and bs ab aap tino hi ho mere ko samajne wale isliye jealousy to rahegi wo proof hai ki me aap tino se khone se kitna darta hu
+bs khayal rakho aap apna me hamesha aap tino ke sath hi hu :) 
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">idhar ungli maro :) ➜</button>
+
+
+</div>
+
+<div class="page">
+
+<h1>:D 💚</h1>
+
+<p>
+aap tino na best ho ji aap tino perfect ho diamond se bhi jyada ho yrr itne pyare se mujhme hi kuch kami hai bs
+but agar esa kabhi hua in future agae aapko chordne ka man kre to pls ek bari baat krlena mere se aake jyada se jyada 1 - 2 din lagege
+but fix hojayega dw yrrr but chord doge to shayad fir puri life yehi trauma reh jaye and sab life me disturb hojaye chordne se sirf hume hurt hoga
+so kabhi overthinkinng aaye to baat krlege hn na :) or khush raha kro bs apni health ka khayal rakho me kahi nahi jane wala aapko chord ke 
+jab tak saans chl rahi :)
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">idhar ungli maro :) ➜</button>
+
+
+
+
+
+</div>
+
+<div class="page">
+
+<h1>Yrr dekho sach ye tha ki...</h1>
+
+<p>
+Like yrr aap tino itne aache ho nazar na lag jaye and ha me jealous hota tha but kabhi share nahi kiya ik meri galti hai but yrr 
+nahi hota tha share sirf wahi baat baki sab share krta tha ik aap bhi jealous hote the but mere ander ye chiz bahut jyada amount me hai
+like agar mujhe black magic aata to jo bhi aapke pass aake hurt kre uske ghar hi demons bhej du d:  
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">idhar ji :) ➜</button>
+
+</div>
+
+<div class="page">
+
+<h1>...</h1>
+
+<p>
+or agar mere se koi galti hogai ho to bs me mafi hi mang sakta or bs apologies krne ke liye ese gift bana ke aapko khush rakh sakta 
+and baki sari chize share ki hai mene bs  ye nahi ki thi and aaj wo bhi krdi and aapko change nahi hona thi hai aap jese ho wese hi perfect ho
+or to bbs khush raha kro and koi baat hoto mere se krliya krna solution nikal dege :)
+</p>
+
+<button onclick="prev()">⬅ Previous</button>
+
+<button onclick="next()">idhar ji :) ➜</button>
+
+
+</div>
+
+<div class="page">
+
+<div class="forgive">
+💚 Mujhe maaf krdo.. 💚
+</div>
+
+<p>
+mujhe bs overthinking hoti and uski wajhse me hamesha galat decision leleta hu like chord ke chale jana taki future me jyada hurt na hou
+and zara se mene baat ki thi cuz uss time wohi thi bs and mera dil bahut bhari hora tha and aap kaho to me usko bhi block krduga 
+and idc abt ppl bhad me jaye mujhe apni behene pyari hai bs so  maaf krdo yrr galti hogai na but me hamesha aapse attach  rahuga :)
+</p>
+
+<button onclick="celebrate()">
+🎉 Forgive Me
+</button>
+
+<button onclick="prev()">
+⬅ Previous
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let current=0;
+
+const pages=document.querySelectorAll(".page");
+
+function show(index){
+
+pages.forEach(p=>p.classList.remove("active"));
+
+pages[index].classList.add("active");
+
+}
+
+function next(){
+
+if(current<pages.length-1){
+
+current++;
+
+show(current);
+
+}
+
+}
+
+function prev(){
+
+if(current>0){
+
+current--;
+
+show(current);
+
+}
+
+}
+
+function celebrate(){
+
+const duration=5000;
+
+const end=Date.now()+duration;
+
+(function frame(){
+
+confetti({
+
+particleCount:5,
+angle:60,
+spread:60,
+origin:{x:0}
+
+});
+
+confetti({
+
+particleCount:5,
+angle:120,
+spread:60,
+origin:{x:1}
+
+});
+
+if(Date.now()<end){
+
+requestAnimationFrame(frame);
+
+}
+
+})();
+
+alert("💚 Thank you for giving my apology a chance.");
+
+}
+
+</script>
+
+</body>
+</html>
